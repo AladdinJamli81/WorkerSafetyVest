@@ -1,0 +1,42 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "wearable-technologies",
+          "appId": "1:553708639306:android:09840143342ac20d1982b3",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "wearable-technologies",
+          "configurations": {
+            "android": "1:553708639306:android:09840143342ac20d1982b3",
+            "ios": "1:553708639306:ios:f830719de995127c1982b3",
+            "macos": "1:553708639306:ios:f830719de995127c1982b3",
+            "web": "1:553708639306:web:9a348ef070133b5e1982b3",
+            "windows": "1:553708639306:web:bb628c660fe462171982b3"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}

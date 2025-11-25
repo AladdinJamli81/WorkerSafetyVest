@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "553708639306",
+    "firebase_url": "https://wearable-technologies-default-rtdb.firebaseio.com",
+    "project_id": "wearable-technologies",
+    "storage_bucket": "wearable-technologies.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553708639306:android:09840143342ac20d1982b3",
+        "android_client_info": {
+          "package_name": "com.example.worker_safety_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQcT-EX_rJIXhqjeq8G96CkfK57UAdsAo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
